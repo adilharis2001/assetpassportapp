@@ -1,0 +1,30 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #f8f9fa;
+}
+
+.app-body {
+  display: flex;
+  flex: 1;
+}
+
+.main-content {
+  flex: 1;
+  margin-left: 280px;
+  min-height: calc(100vh - 64px - 57px); /* viewport height minus header and footer */
+  background-color: #f8f9fa;
+  overflow-y: auto;
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    margin-left: 0;
+  }
+  
+  /* Hide sidebar on mobile - could be implemented as overlay later */
+  .sidebar {
+    display: none;
+  }
+}

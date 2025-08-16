@@ -1,0 +1,44 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f8f9fa;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Dynamic Widget Custom Styling */
+[data-dynamic-id] {
+  font-family: inherit !important;
+}
+
+/* Style the Dynamic connect button to match our theme */
+[data-dynamic-id] button {
+  border-radius: 8px !important;
+  font-weight: 500 !important;
+  transition: all 0.2s !important;
+}
+
+/* Override Dynamic's default button colors to match our coral theme */
+[data-dynamic-id] button[data-testid="connect-button"] {
+  background-color: #e88f8f !important;
+  border: 1px solid #e88f8f !important;
+  color: white !important;
+}
+
+[data-dynamic-id] button[data-testid="connect-button"]:hover {
+  background-color: #d67d7d !important;
+  border-color: #d67d7d !important;
+}
